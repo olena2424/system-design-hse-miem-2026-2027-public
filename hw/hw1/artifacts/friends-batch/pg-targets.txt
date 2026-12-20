@@ -1,0 +1,17 @@
+       queryid        | calls | total_ms | rows  |                                    query                                     
+----------------------+-------+----------+-------+------------------------------------------------------------------------------
+ -6360654064337136902 |  1616 | 1868.571 |  6464 | /* booking.insert_group_holds */                                            +
+                      |       |          |       |  INSERT INTO holds(id,event_id,seat_id,user_id,status,expires_at,created_at)+
+                      |       |          |       |  SELECT h.id,$2,h.seat_id,$3,$7,$4,$5                                       +
+                      |       |          |       |  FROM unnest($1::uuid[],$6::bigint[]) AS h(id,seat_id)
+ -1554175176938524861 |   154 |  326.995 |   616 | /* booking.insert_group_holds */                                            +
+                      |       |          |       |  INSERT INTO holds(id,event_id,seat_id,user_id,status,expires_at,created_at)+
+                      |       |          |       |  SELECT h.id,$2,h.seat_id,$3,$7,$4,$5                                       +
+                      |       |          |       |  FROM unnest($1::uuid[],$6::bigint[]) AS h(id,seat_id)
+  6577496686756578238 |    38 |   32.778 | 38000 | /* catalog.seats_by_sector */                                               +
+                      |       |          |       |                 SELECT s.id, s.sector_id, sec.venue_id, s.row_no, s.seat_no +
+                      |       |          |       |                 FROM seats s JOIN sectors sec ON sec.id = s.sector_id       +
+                      |       |          |       |                 WHERE s.sector_id = $1                                      +
+                      |       |          |       |                 ORDER BY s.id
+(3 rows)
+

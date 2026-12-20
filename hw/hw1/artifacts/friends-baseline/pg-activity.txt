@@ -1,0 +1,14 @@
+        state        | wait_event_type |     wait_event      | count 
+---------------------+-----------------+---------------------+-------
+                     | Activity        | WalWriterMain       |     1
+                     | Activity        | LogicalLauncherMain |     1
+                     | Activity        | AutovacuumMain      |     1
+ active              | IO              | WalSync             |     1
+ idle in transaction | Client          | ClientRead          |     2
+                     | Activity        | CheckpointerMain    |     1
+ active              |                 |                     |     1
+                     | Activity        | BgwriterMain        |     1
+ idle                | Client          | ClientRead          |    33
+ active              | Client          | ClientRead          |     1
+(10 rows)
+

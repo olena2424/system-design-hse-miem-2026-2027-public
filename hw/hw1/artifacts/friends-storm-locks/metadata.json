@@ -1,0 +1,20 @@
+{
+  "wallSeconds": 137.7849043,
+  "invariantExit": 1,
+  "scenario": "storm",
+  "queueSettled": true,
+  "traceError": null,
+  "start": "2026-12-20T10:46:05.3629418+00:00",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "end": "2026-12-20T10:48:23.1478461+00:00",
+  "profileExit": 0,
+  "k6Exit": 99,
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "groupCount": 4,
+  "stage": "locks",
+  "scenarioHash": "A8F1B831FBBA0B737B7E4F9B15413BE552F4D2AA26C57EF80DF4B3312150516A",
+  "rate": null,
+  "branch": "hw1",
+  "image": "sha256:6b3d7e30f90495109ba0badede476a16e4bba8918e2792bbdd4a6187f75bccb2",
+  "duration": "2m + 10s ramp-up/down"
+}

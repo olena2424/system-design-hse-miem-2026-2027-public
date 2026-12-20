@@ -122,6 +122,26 @@ type CreateHoldInput struct {
 	AdmissionToken string
 }
 
+// CreateGroupInput — атомарное удержание смежных мест в секторе.
+type CreateGroupInput struct {
+	EventID        uuid.UUID `json:"event_id"`
+	SectorID       uuid.UUID `json:"sector_id"`
+	UserID         uuid.UUID `json:"user_id"`
+	Count          int       `json:"count"`
+	IdempotencyKey string    `json:"-"`
+	AdmissionToken string    `json:"-"`
+}
+
+// HoldGroup — неизменяемый результат создания группы; статусы читаются через GET hold.
+type HoldGroup struct {
+	ID       uuid.UUID `json:"id"`
+	EventID  uuid.UUID `json:"event_id"`
+	SectorID uuid.UUID `json:"sector_id"`
+	UserID   uuid.UUID `json:"user_id"`
+	Count    int       `json:"count"`
+	Holds    []Hold    `json:"holds"`
+}
+
 // CreateOrderInput — POST /v1/orders.
 type CreateOrderInput struct {
 	HoldIDs        []uuid.UUID
@@ -201,6 +221,7 @@ type SoldCounter interface {
 
 // Service — публичный сервис бронирования.
 type Service interface {
+	CreateGroup(ctx context.Context, in CreateGroupInput) (HoldGroup, error)
 	SeatStateReader
 	SoldCounter
 	CreateHold(ctx context.Context, in CreateHoldInput) (Hold, error)

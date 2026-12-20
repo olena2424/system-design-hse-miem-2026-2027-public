@@ -1,0 +1,24 @@
+{
+  "stage": "locks",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "image": "sha256:6b3d7e30f90495109ba0badede476a16e4bba8918e2792bbdd4a6187f75bccb2",
+  "sourceHashes": [
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\booking\\app\\service.go",
+      "Hash": "36F41CCF9851289693DB508D0FA6A854A68AB2BDD98FC208A2E7D1B79327E687"
+    },
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\catalog\\app\\group.go",
+      "Hash": "F57C2AF321BAA79BEECA01EFFE49283030CB522D5D40F0A0A64F633C978975AE"
+    },
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\booking\\app\\group.go",
+      "Hash": "D82DDAFE4D3C6087646496840E67E8526C77D35060164F59771212C6776286A6"
+    },
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\booking\\adapters\\pg\\group.go",
+      "Hash": "A193464F1C752F07ADF1A46C5AAFD2A24EA1F4F7A350AC7B4D83BAD5076A195F"
+    }
+  ],
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b"
+}

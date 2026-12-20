@@ -1,0 +1,31 @@
+ calls | total_ms | mean_ms |  rows  |                                                                        query                                                                         
+-------+----------+---------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------
+ 14280 | 38352.71 |   2.686 |  14280 | /* catalog.bump_sector_version */                                                                                                                   +
+       |          |         |        |                         INSERT INTO catalog_sector_version (event_id, sector_id, version, updated_at) VALUES ($1, $2, $3, now())                    +
+       |          |         |        |                         ON CONFLICT (event_id, sector_id) DO UPDATE SET version = catalog_sector_version.version + $4, updated_at = now()           +
+       |          |         |        |                         RETURNING version
+ 14280 |  3029.45 |   0.212 |  14280 | /* catalog.projection_upsert */                                                                                                                     +
+       |          |         |        |                         INSERT INTO catalog_seat_state (event_id, seat_id, sector_id, state, version, updated_at) VALUES ($1, $2, $3, $4, $5, now())+
+       |          |         |        |                         ON CONFLICT (event_id, seat_id) DO UPDATE SET state = EXCLUDED.state, version = EXCLUDED.version, updated_at = now()
+  7140 |  2942.38 |   0.412 |   7140 | /* booking.insert_order_item */ INSERT INTO order_items (order_id, hold_id) VALUES ($1, $2)
+  7140 |  2414.26 |   0.338 |   7140 | /* ticketing.insert */                                                                                                                              +
+       |          |         |        |                 INSERT INTO tickets (id, order_id, event_id, seat_id, code, issued_at) VALUES ($1, $2, $3, $4, $5, $6)                              +
+       |          |         |        |                 ON CONFLICT (order_id, seat_id) DO NOTHING
+  5355 |  2069.71 |   0.387 |   5355 | /* booking.get_order */ SELECT o.id, o.event_id, o.user_id, o.status, o.amount::text, o.idempotency_key, o.created_at, o.updated_at,                +
+       |          |         |        |                 coalesce(array_agg(oi.hold_id ORDER BY h.id) FILTER (WHERE oi.hold_id IS NOT NULL), $2),                                            +
+       |          |         |        |                 coalesce(array_agg(h.seat_id ORDER BY h.id) FILTER (WHERE h.seat_id IS NOT NULL), $3)                                               +
+       |          |         |        |         FROM orders o                                                                                                                               +
+       |          |         |        |         LEFT JOIN order_items oi ON oi.order_id = o.id                                                                                              +
+       |          |         |        |         LEFT JOIN holds h ON h.id = oi.hold_id WHERE o.id = $1 GROUP BY o.id
+  7140 |  1886.65 |   0.264 |   7140 | /* booking.update_hold */ UPDATE holds SET status = $2, expires_at = $3 WHERE id = $1
+  1706 |  1796.68 |   1.053 |   6824 | /* booking.insert_group_holds */                                                                                                                    +
+       |          |         |        |  INSERT INTO holds(id,event_id,seat_id,user_id,status,expires_at,created_at)                                                                        +
+       |          |         |        |  SELECT h.id,$2,h.seat_id,$3,$7,$4,$5                                                                                                               +
+       |          |         |        |  FROM unnest($1::uuid[],$6::bigint[]) AS h(id,seat_id)
+ 14280 |  1336.62 |   0.094 |  14280 | /* catalog.seat_sector */ SELECT sector_id FROM seats WHERE id = $1
+  1788 |  1199.71 |   0.671 |   1785 | /* notifier.processed_insert */                                                                                                                     +
+       |          |         |        |                         INSERT INTO notifier.processed_events (event_id, consumer) VALUES ($1, $2)                                                  +
+       |          |         |        |                         ON CONFLICT DO NOTHING RETURNING $3
+  1801 |   978.07 |   0.543 | 166960 | /* booking.group_taken */ SELECT seat_id FROM holds WHERE event_id=$1 AND seat_id=ANY($2) AND status IN ($3,$4)
+(10 rows)
+

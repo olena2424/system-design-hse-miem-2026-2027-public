@@ -1,0 +1,13 @@
+                                     QUERY PLAN                                      
+-------------------------------------------------------------------------------------
+ Result
+   Output: pg_advisory_xact_lock('-685305133'::integer, (seat_id)::integer), seat_id
+   ->  Sort
+         Output: seat_id
+         Sort Key: chosen.seat_id
+         ->  Function Scan on pg_catalog.unnest chosen
+               Output: seat_id
+               Function Call: unnest('{204,203,202,201}'::bigint[])
+ Query Identifier: -6958657886922276706
+(9 rows)
+

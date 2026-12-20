@@ -25,6 +25,23 @@ type invariant struct {
 }
 
 var invariants = []invariant{
+	{"I7", "групповой hold: полный смежный отрезок одного сектора, ряда и владельца", `
+		SELECT count(*) FROM (
+		SELECT g.id FROM booking_groups g
+		LEFT JOIN LATERAL jsonb_array_elements(g.payload->'holds') item ON true
+		LEFT JOIN holds h ON h.id=(item->>'id')::uuid
+		LEFT JOIN seats s ON s.id=h.seat_id
+		GROUP BY g.id
+		HAVING count(h.id)<>(g.payload->>'count')::int
+		OR count(DISTINCT h.id)<>(g.payload->>'count')::int
+		OR count(s.id)<>count(h.id)
+		OR count(DISTINCT s.sector_id)<>1 OR count(DISTINCT s.row_no)<>1
+		OR max(s.seat_no)-min(s.seat_no)+1<>count(h.id)
+		OR bool_or(h.event_id<>(g.payload->>'event_id')::uuid)
+		OR bool_or(h.user_id<>(g.payload->>'user_id')::uuid)
+		OR bool_or(s.sector_id<>(g.payload->>'sector_id')::uuid)
+		OR bool_or(h.seat_id<>(item->>'seat_id')::bigint)
+		) broken`},
 	{"I1", "нет двух active hold на одно (event, seat)", `
 		SELECT count(*) FROM (
 			SELECT event_id, seat_id FROM holds WHERE status = 'active' GROUP BY event_id, seat_id HAVING count(*) > 1

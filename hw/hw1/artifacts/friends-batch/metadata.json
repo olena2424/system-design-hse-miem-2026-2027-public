@@ -1,0 +1,19 @@
+{
+  "start": "2026-12-20T10:20:35.5600024+00:00",
+  "branch": "hw1",
+  "groupCount": 4,
+  "k6Exit": 99,
+  "duration": "90s",
+  "end": "2026-12-20T10:22:05.7347672+00:00",
+  "image": "sha256:59fe9bdab724c9b5820762dfd36a98bdb38c37e3f7aef2b07998c9f2f11de63f",
+  "wallSeconds": 90.1747648,
+  "queueSettled": true,
+  "stage": "batch",
+  "rate": 20,
+  "scenario": "group",
+  "profileExit": 0,
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "invariantExit": 0,
+  "traceError": null
+}

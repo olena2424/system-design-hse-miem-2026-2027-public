@@ -1,0 +1,6 @@
+ calls | total_ms |                                        query                                         
+-------+----------+--------------------------------------------------------------------------------------
+  3571 |  383.920 | /* booking.find_group */ SELECT payload FROM booking_groups WHERE idempotency_key=$1
+  5372 |   63.878 | /* booking.lock_group_key */ SELECT pg_advisory_xact_lock(hashtextextended($1, 0))
+(2 rows)
+

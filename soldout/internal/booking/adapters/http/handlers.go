@@ -22,12 +22,30 @@ func New(svc api.Service) *Handler { return &Handler{svc: svc} }
 
 // Mount регистрирует маршруты.
 func (h *Handler) Mount(r chi.Router) {
+	r.Post("/v1/holds/group", h.createGroup)
 	r.Post("/v1/holds", h.createHold)
 	r.Get("/v1/holds/{id}", h.getHold)
 	r.Delete("/v1/holds/{id}", h.releaseHold)
 	r.Post("/v1/orders", h.createOrder)
 	r.Get("/v1/orders/{id}", h.getOrder)
 	r.Post("/v1/orders/{id}/pay", h.payOrder)
+}
+
+func (h *Handler) createGroup(w http.ResponseWriter, r *http.Request) {
+	var in api.CreateGroupInput
+	if err := httpx.Decode(r, &in); err != nil {
+		httpx.WriteError(w, r, err)
+		return
+	}
+	in.IdempotencyKey = r.Header.Get("Idempotency-Key")
+	in.AdmissionToken = r.Header.Get("X-Admission-Token")
+	otel.SetUser(r.Context(), in.UserID.String())
+	group, err := h.svc.CreateGroup(r.Context(), in)
+	if err != nil {
+		httpx.WriteError(w, r, mapErr(err))
+		return
+	}
+	httpx.JSON(w, http.StatusCreated, group)
 }
 
 type holdRequest struct {
@@ -155,7 +173,7 @@ func mapErr(err error) error {
 		return httpx.Wrap(http.StatusUnauthorized, "admission_required", err)
 	case errors.Is(err, api.ErrHoldNotFound), errors.Is(err, api.ErrOrderNotFound):
 		return httpx.Wrap(http.StatusNotFound, "not_found", err)
-	case errors.Is(err, catalogapi.ErrEventNotFound), errors.Is(err, catalogapi.ErrSeatNotFound):
+	case errors.Is(err, catalogapi.ErrEventNotFound), errors.Is(err, catalogapi.ErrSeatNotFound), errors.Is(err, catalogapi.ErrSectorNotFound):
 		return httpx.Wrap(http.StatusNotFound, "not_found", err)
 	case errors.Is(err, api.ErrHoldNotActive), errors.Is(err, api.ErrHoldExpired), errors.Is(err, api.ErrHoldAlreadyOrdered):
 		return httpx.Wrap(http.StatusConflict, "hold_state", err)
@@ -167,7 +185,7 @@ func mapErr(err error) error {
 		return httpx.Wrap(http.StatusPaymentRequired, "payment_failed", err)
 	case errors.Is(err, api.ErrIdempotencyConflict):
 		return httpx.Wrap(http.StatusConflict, "idempotency_conflict", err)
-	case errors.Is(err, api.ErrHoldsMismatch), errors.Is(err, api.ErrValidation):
+	case errors.Is(err, api.ErrHoldsMismatch), errors.Is(err, api.ErrValidation), errors.Is(err, catalogapi.ErrValidation):
 		return httpx.Wrap(http.StatusUnprocessableEntity, "validation", err)
 	}
 	return err

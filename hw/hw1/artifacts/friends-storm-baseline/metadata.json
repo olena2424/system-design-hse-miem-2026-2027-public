@@ -1,0 +1,19 @@
+{
+  "stage": "baseline",
+  "traceError": null,
+  "scenario": "storm",
+  "wallSeconds": 137.6054195,
+  "image": "sha256:abf175b408e09cefa87d4ea2817b91254ee99806edb6816aeaf9afba2e44d738",
+  "rate": null,
+  "duration": "2m + 10s ramp-up/down",
+  "branch": "hw1",
+  "invariantExit": 1,
+  "end": "2026-12-20T10:45:15.7556072+00:00",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "start": "2026-12-20T10:42:58.1501877+00:00",
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "queueSettled": true,
+  "profileExit": 0,
+  "groupCount": 4,
+  "k6Exit": 99
+}

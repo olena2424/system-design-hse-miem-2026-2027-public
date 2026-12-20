@@ -119,6 +119,7 @@ var (
 
 // Service — публичный сервис каталога.
 type Service interface {
+	GroupSeats(ctx context.Context, eventID, sectorID uuid.UUID) ([]Seat, error)
 	ListEvents(ctx context.Context) ([]Event, error)
 	GetEvent(ctx context.Context, id uuid.UUID) (Event, error)
 	GetSeat(ctx context.Context, seatID int64) (Seat, error)

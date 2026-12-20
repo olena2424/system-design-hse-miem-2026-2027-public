@@ -1,0 +1,21 @@
+       queryid        | calls | total_ms | rows  |                                         query                                         
+----------------------+-------+----------+-------+---------------------------------------------------------------------------------------
+ -6360654064337136902 |  1675 | 3872.425 |  6700 | /* booking.insert_group_holds */                                                     +
+                      |       |          |       |  INSERT INTO holds(id,event_id,seat_id,user_id,status,expires_at,created_at)         +
+                      |       |          |       |  SELECT h.id,$2,h.seat_id,$3,$7,$4,$5                                                +
+                      |       |          |       |  FROM unnest($1::uuid[],$6::bigint[]) AS h(id,seat_id)
+ -1554175176938524861 |    98 |  324.637 |   392 | /* booking.insert_group_holds */                                                     +
+                      |       |          |       |  INSERT INTO holds(id,event_id,seat_id,user_id,status,expires_at,created_at)         +
+                      |       |          |       |  SELECT h.id,$2,h.seat_id,$3,$7,$4,$5                                                +
+                      |       |          |       |  FROM unnest($1::uuid[],$6::bigint[]) AS h(id,seat_id)
+  3412135601275061544 |  1800 |  885.869 |  7200 | /* booking.lock_group_seats */                                                       +
+                      |       |          |       |                 SELECT pg_advisory_xact_lock(hashtext($1::text), chosen.seat_id::int)+
+                      |       |          |       |                 FROM unnest($2::bigint[]) AS chosen(seat_id)                         +
+                      |       |          |       |                 ORDER BY chosen.seat_id
+  6577496686756578238 |    38 |  168.368 | 38000 | /* catalog.seats_by_sector */                                                        +
+                      |       |          |       |                 SELECT s.id, s.sector_id, sec.venue_id, s.row_no, s.seat_no          +
+                      |       |          |       |                 FROM seats s JOIN sectors sec ON sec.id = s.sector_id                +
+                      |       |          |       |                 WHERE s.sector_id = $1                                               +
+                      |       |          |       |                 ORDER BY s.id
+(4 rows)
+

@@ -1,0 +1,14 @@
+CONTAINER ID   NAME                                 CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+984a3d059313   soldout-hw1-l5-soldout-1             60.47%    63.79MiB / 512MiB     12.46%    455MB / 522MB     0B / 0B           19
+743f0b050eae   soldout-hw1-l5-otel-collector-1      0.07%     71.32MiB / 384MiB     18.57%    189MB / 32.1MB    206MB / 0B        9
+35e875174764   soldout-hw1-l5-grafana-1             1.86%     124MiB / 512MiB       24.22%    27.1MB / 722kB    210MB / 107MB     19
+c7fbb4d387a6   soldout-hw1-l5-pgbouncer-1           40.51%    12.64MiB / 15.34GiB   0.08%     1.02GB / 982MB    4.55MB / 0B       1
+505aaa3e809f   soldout-hw1-l5-postgres-exporter-1   2.70%     8.816MiB / 128MiB     6.89%     21.8MB / 10.9MB   14MB / 0B         5
+c0db6ebca5a4   soldout-hw1-l5-notifier-1            1.78%     8.297MiB / 128MiB     6.48%     99.2kB / 286kB    0B / 0B           8
+1166e113f6d5   soldout-hw1-l5-tempo-1               49.38%    266.1MiB / 1.5GiB     17.32%    28MB / 338kB      85.2MB / 323MB    9
+3b798d9716b7   soldout-hw1-l5-mailgw-1              0.22%     9.344MiB / 64MiB      14.60%    9.46MB / 10MB     12.3kB / 0B       8
+8e9f64410263   soldout-hw1-l5-pyroscope-1           0.95%     24.51MiB / 768MiB     3.19%     24.6kB / 1.43kB   77MB / 5.7MB      7
+531fd0263c23   soldout-hw1-l5-prometheus-1          0.69%     41.46MiB / 512MiB     8.10%     20.9MB / 1.47MB   71.5MB / 10.1MB   13
+aa3c7f3fc3c8   soldout-hw1-l5-valkey-1              12.96%    22.74MiB / 15.34GiB   0.14%     103MB / 795MB     13.8MB / 24.9MB   10
+e57f1e077a7f   soldout-hw1-l5-postgres-1            89.02%    145.2MiB / 512MiB     28.36%    458MB / 638MB     414kB / 1.82GB    31
+f6f0bb6f6237   soldout-hw1-l5-valkey-exporter-1     1.82%     10.2MiB / 64MiB       15.94%    10.9MB / 4.55MB   10.1MB / 0B       8
