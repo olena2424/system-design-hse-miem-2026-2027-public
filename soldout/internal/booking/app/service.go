@@ -24,10 +24,17 @@ import (
 
 // Tx — операции внутри транзакции.
 type Tx interface {
+	LockUser(ctx context.Context, eventID, userID uuid.UUID) error
+	LockGroupKey(ctx context.Context, key string) error
+	FindGroup(ctx context.Context, key string) (api.HoldGroup, bool, error)
+	InsertGroup(ctx context.Context, key string, group api.HoldGroup) error
+	TakenSeats(ctx context.Context, eventID uuid.UUID, ids []int64) (map[int64]bool, error)
 	LockSeat(ctx context.Context, eventID uuid.UUID, seatID int64) error
+	LockGroupSeats(ctx context.Context, eventID uuid.UUID, seatIDs []int64) error
 	CountUserHolds(ctx context.Context, eventID, userID uuid.UUID) (int, error)
 	SeatSold(ctx context.Context, eventID uuid.UUID, seatID int64) (bool, error)
 	InsertHold(ctx context.Context, h domain.Hold) error
+	InsertGroupHolds(ctx context.Context, holds []domain.Hold) error
 	GetHoldsForUpdate(ctx context.Context, ids []uuid.UUID) ([]domain.Hold, error)
 	UpdateHold(ctx context.Context, h domain.Hold) error
 	HoldsInOpenOrders(ctx context.Context, ids []uuid.UUID) (bool, error)
@@ -120,6 +127,9 @@ func (s *Service) CreateHold(ctx context.Context, in api.CreateHoldInput) (api.H
 
 	hold := domain.NewHold(in.EventID, in.SeatID, in.UserID, s.now(), s.opts.HoldTTL)
 	err = s.store.InTx(ctx, func(tx Tx) error {
+		if err := tx.LockUser(ctx, in.EventID, in.UserID); err != nil {
+			return err
+		}
 		// Сериализуем конкурентов на одно место. На L1 — без try-lock: очередь на «горячем» месте (см. занятие 2).
 		if err := tx.LockSeat(ctx, in.EventID, in.SeatID); err != nil {
 			return err

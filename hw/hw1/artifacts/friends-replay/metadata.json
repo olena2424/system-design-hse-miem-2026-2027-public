@@ -1,0 +1,19 @@
+{
+  "stage": "replay",
+  "rate": 20,
+  "image": "sha256:80d523bd78abc2942264021a04abdf40ba0cd1f30b966c76095018b30bfc2788",
+  "traceError": null,
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "groupCount": 4,
+  "start": "2026-12-20T10:29:41.0157030+00:00",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "wallSeconds": 89.8840981,
+  "branch": "hw1",
+  "k6Exit": 99,
+  "duration": "90s",
+  "scenario": "group",
+  "queueSettled": true,
+  "invariantExit": 0,
+  "profileExit": 0,
+  "end": "2026-12-20T10:31:10.8998011+00:00"
+}

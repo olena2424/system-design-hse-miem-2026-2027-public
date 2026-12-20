@@ -1,0 +1,13 @@
+       queryid        | calls | total_ms  | rows  |                                               query                                                
+----------------------+-------+-----------+-------+----------------------------------------------------------------------------------------------------
+ -3706913359732353657 | 15174 | 14916.628 | 15174 | /* booking.insert_hold */                                                                         +
+                      |       |           |       |                 INSERT INTO holds (id, event_id, seat_id, user_id, status, expires_at, created_at)+
+                      |       |           |       |                 VALUES ($1, $2, $3, $4, $5, $6, $7)
+  4573664596866492752 | 19102 |   449.765 | 19102 | /* booking.lock_seat */ SELECT pg_advisory_xact_lock(hashtext($1::text), $2::int)
+  6577496686756578238 |    40 |    44.731 | 40000 | /* catalog.seats_by_sector */                                                                     +
+                      |       |           |       |                 SELECT s.id, s.sector_id, sec.venue_id, s.row_no, s.seat_no                       +
+                      |       |           |       |                 FROM seats s JOIN sectors sec ON sec.id = s.sector_id                             +
+                      |       |           |       |                 WHERE s.sector_id = $1                                                            +
+                      |       |           |       |                 ORDER BY s.id
+(3 rows)
+

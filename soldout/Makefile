@@ -256,6 +256,9 @@ fitness-red-semgrep:  ## красный пример: правило наход�
 
 lint-all: vet lint-arch lint-migrations lint-semgrep
 
+.PHONY: friends
+friends:  ## HW1 V3: полный путь групповой покупки
+	$(K6_RUN) -e GROUP_COUNT=$(or $(GROUP_COUNT),4) -e RATE=$(or $(RATE),20) -e DURATION=$(or $(DURATION),90s) --summary-export /results/friends.json /scripts/friends.js
 test:
 	go test ./... -count=1
 

@@ -1,0 +1,85 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.31kB 0.0s done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1.7
+#2 DONE 2.2s
+
+#3 docker-image://docker.io/docker/dockerfile:1.7@sha256:a57df69d0ea827fb7266491f2813635de6f17269be881f696fbfdf2d83dda33e
+#3 resolve docker.io/docker/dockerfile:1.7@sha256:a57df69d0ea827fb7266491f2813635de6f17269be881f696fbfdf2d83dda33e 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for gcr.io/distroless/static-debian12:nonroot
+#4 ...
+
+#5 [internal] load metadata for docker.io/library/golang:1.27-alpine
+#5 DONE 1.2s
+
+#4 [internal] load metadata for gcr.io/distroless/static-debian12:nonroot
+#4 DONE 1.4s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 95B 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 ...
+
+#8 [build 1/6] FROM docker.io/library/golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa
+#8 resolve docker.io/library/golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa 0.0s done
+#8 DONE 0.0s
+
+#9 [stage-1 1/5] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#9 resolve gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab 0.0s done
+#9 DONE 0.1s
+
+#7 [internal] load build context
+#7 transferring context: 148.78kB 0.1s done
+#7 DONE 0.1s
+
+#10 [build 2/6] WORKDIR /src
+#10 CACHED
+
+#11 [build 3/6] COPY go.mod go.sum ./
+#11 CACHED
+
+#12 [build 4/6] RUN --mount=type=cache,target=/go/pkg/mod go mod download
+#12 CACHED
+
+#13 [build 5/6] COPY . .
+#13 DONE 0.1s
+
+#14 [build 6/6] RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build     go build -ldflags="-s -w -X main.version=hw1-l5-baseline" -o /out/soldout ./cmd/soldout &&     go build -ldflags="-s -w" -o /out/invariant-checker ./tools/invariant-checker &&     go build -ldflags="-s -w" -o /out/mailgw ./cmd/mailgw &&     go build -ldflags="-s -w -X main.version=hw1-l5-baseline" -o /out/notifier ./cmd/notifier
+#14 DONE 10.6s
+
+#9 [stage-1 1/5] FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+#9 CACHED
+
+#15 [stage-1 2/5] COPY --from=build /out/soldout /soldout
+#15 DONE 0.2s
+
+#16 [stage-1 3/5] COPY --from=build /out/invariant-checker /invariant-checker
+#16 DONE 0.2s
+
+#17 [stage-1 4/5] COPY --from=build /out/mailgw /mailgw
+#17 DONE 0.2s
+
+#18 [stage-1 5/5] COPY --from=build /out/notifier /notifier
+#18 DONE 0.3s
+
+#19 exporting to image
+#19 exporting layers
+#19 exporting layers 3.9s done
+#19 exporting manifest sha256:eaf03ae6a3fc604975bc4e5ec87286b5bae6bb3023a9184e5a17c3fece94a9f4 0.1s done
+#19 exporting config sha256:dc38544a497a71561284413ad79661dedb31d4fbd3f46601f8037d9d3d28b107 0.0s done
+#19 exporting attestation manifest sha256:70c44e8d635b7fff5b8423d4476761564ec3ad5e10d8e207fb4969eaa6f00355 0.1s done
+#19 exporting manifest list sha256:abf175b408e09cefa87d4ea2817b91254ee99806edb6816aeaf9afba2e44d738
+#19 exporting manifest list sha256:abf175b408e09cefa87d4ea2817b91254ee99806edb6816aeaf9afba2e44d738 0.1s done
+#19 naming to docker.io/library/soldout-hw1-l5:baseline done
+#19 unpacking to docker.io/library/soldout-hw1-l5:baseline
+#19 unpacking to docker.io/library/soldout-hw1-l5:baseline 2.0s done
+#19 DONE 6.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/nbj9r4khxc7hmrhg686s09i7p

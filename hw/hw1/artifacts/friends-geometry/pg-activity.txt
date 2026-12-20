@@ -1,0 +1,11 @@
+ state  | wait_event_type |      wait_event      | count 
+--------+-----------------+----------------------+-------
+        | Timeout         | CheckpointWriteDelay |     1
+        | Activity        | WalWriterMain        |     1
+        | Activity        | LogicalLauncherMain  |     1
+        | Activity        | AutovacuumMain       |     1
+ active |                 |                      |     1
+ idle   | Client          | ClientRead           |    37
+        | Activity        | BgwriterHibernate    |     1
+(7 rows)
+

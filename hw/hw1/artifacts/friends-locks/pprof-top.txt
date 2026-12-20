@@ -1,0 +1,49 @@
+File: soldout
+Build ID: c71aa854dc7733d8efcf4e3a63a9112384ff4f7b
+Type: cpu
+Time: 2026-12-20 13:39:16 MSK
+Duration: 60s, Total samples = 26.08s (43.47%)
+Showing nodes accounting for 14.29s, 54.79% of 26.08s total
+Dropped 1037 nodes (cum <= 0.13s)
+Showing top 40 nodes out of 338
+      flat  flat%   sum%        cum   cum%
+     8.61s 33.01% 33.01%      8.61s 33.01%  internal/runtime/syscall/linux.Syscall6
+     1.97s  7.55% 40.57%      1.97s  7.55%  runtime.futex
+     0.28s  1.07% 41.64%      0.28s  1.07%  runtime.memclrNoHeapPointers
+     0.26s     1% 42.64%      0.47s  1.80%  runtime.scanObject
+     0.25s  0.96% 43.60%      0.25s  0.96%  runtime.memmove
+     0.18s  0.69% 44.29%      0.18s  0.69%  runtime.spanClass.sizeclass (inline)
+     0.18s  0.69% 44.98%      0.18s  0.69%  runtime.write1
+     0.16s  0.61% 45.59%      0.16s  0.61%  internal/runtime/maps.ctrlGroup.matchH2 (inline)
+     0.14s  0.54% 46.13%      0.14s  0.54%  runtime.nextFreeFast (inline)
+     0.11s  0.42% 46.55%      1.92s  7.36%  github.com/jackc/pgx/v5/pgproto3.(*Frontend).Receive
+     0.11s  0.42% 46.97%      0.34s  1.30%  regexp.(*Regexp).tryBacktrack
+     0.11s  0.42% 47.39%      1.41s  5.41%  runtime.netpoll
+     0.10s  0.38% 47.78%      0.59s  2.26%  runtime.newobject
+     0.09s  0.35% 48.12%      0.19s  0.73%  runtime.(*unwinder).resolveInternal
+     0.09s  0.35% 48.47%      1.63s  6.25%  runtime.mallocgc
+     0.09s  0.35% 48.81%      0.28s  1.07%  runtime.mapaccess2_faststr
+     0.09s  0.35% 49.16%      0.24s  0.92%  runtime.selectgo
+     0.09s  0.35% 49.50%      0.30s  1.15%  runtime.tryDeferToSpanScan
+     0.08s  0.31% 49.81%      0.49s  1.88%  github.com/jackc/pgx/v5/pgconn/ctxwatch.(*ContextWatcher).Unwatch
+     0.08s  0.31% 50.12%      1.72s  6.60%  github.com/jackc/pgx/v5/pgproto3.(*chunkReader).Next
+     0.08s  0.31% 50.42%      0.83s  3.18%  github.com/nikolaysavelev/soldout/internal/catalog/app.(*Service).GroupSeats
+     0.08s  0.31% 50.73%      0.14s  0.54%  runtime.mallocgcSmallScanNoHeaderSC2
+     0.07s  0.27% 51.00%      3.13s 12.00%  runtime.findRunnable
+     0.07s  0.27% 51.27%      0.16s  0.61%  runtime.lock2
+     0.07s  0.27% 51.53%      0.14s  0.54%  runtime.mallocgcTinySC2
+     0.07s  0.27% 51.80%      0.16s  0.61%  time.runtimeNow
+     0.06s  0.23% 52.03%      1.60s  6.13%  github.com/jackc/pgx/v5/pgconn/internal/bgreader.(*BGReader).Read
+     0.06s  0.23% 52.26%      0.37s  1.42%  github.com/jackc/pgx/v5/pgtype.(*Map).planScan
+     0.06s  0.23% 52.49%      1.27s  4.87%  github.com/jackc/pgx/v5/pgtype.(*encodePlanDriverValuer).Encode
+     0.06s  0.23% 52.72%      1.81s  6.94%  internal/poll.(*FD).Read
+     0.06s  0.23% 52.95%      0.15s  0.58%  internal/runtime/maps.(*Map).Delete
+     0.06s  0.23% 53.18%      0.44s  1.69%  runtime.(*mcache).refill
+     0.06s  0.23% 53.41%      0.29s  1.11%  runtime.(*mcentral).cacheSpan
+     0.06s  0.23% 53.64%      0.24s  0.92%  runtime.stealWork
+     0.05s  0.19% 53.83%      0.26s     1%  encoding/json/v2.makeStructArshaler.func2
+     0.05s  0.19% 54.03%      1.75s  6.71%  github.com/jackc/pgx/v5.(*ExtendedQueryBuilder).Build
+     0.05s  0.19% 54.22%      1.27s  4.87%  github.com/jackc/pgx/v5/multitracer.(*Tracer).TraceQueryEnd
+     0.05s  0.19% 54.41%      0.29s  1.11%  github.com/jackc/pgx/v5/pgtype.(*Map).planEncode
+     0.05s  0.19% 54.60%     13.45s 51.57%  go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp.(*middleware).serveHTTP
+     0.05s  0.19% 54.79%      1.66s  6.37%  io.ReadAtLeast

@@ -1,0 +1,19 @@
+{
+  "branch": "hw1",
+  "duration": "90s",
+  "image": "sha256:6b3d7e30f90495109ba0badede476a16e4bba8918e2792bbdd4a6187f75bccb2",
+  "stage": "locks",
+  "queueSettled": true,
+  "profileExit": 0,
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "start": "2026-12-20T10:39:17.0242202+00:00",
+  "rate": 20,
+  "traceError": null,
+  "wallSeconds": 89.8565661,
+  "k6Exit": 0,
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "invariantExit": 0,
+  "groupCount": 4,
+  "scenario": "group",
+  "end": "2026-12-20T10:40:46.8807863+00:00"
+}

@@ -1,0 +1,12 @@
+       queryid        | calls | total_ms  |  rows   |                                               query                                                
+----------------------+-------+-----------+---------+----------------------------------------------------------------------------------------------------
+ -3706913359732353657 |  6852 |  6488.436 |    6852 | /* booking.insert_hold */                                                                         +
+                      |       |           |         |                 INSERT INTO holds (id, event_id, seat_id, user_id, status, expires_at, created_at)+
+                      |       |           |         |                 VALUES ($1, $2, $3, $4, $5, $6, $7)
+  6577496686756578238 |  3514 | 12305.316 | 3514000 | /* catalog.seats_by_sector */                                                                     +
+                      |       |           |         |                 SELECT s.id, s.sector_id, sec.venue_id, s.row_no, s.seat_no                       +
+                      |       |           |         |                 FROM seats s JOIN sectors sec ON sec.id = s.sector_id                             +
+                      |       |           |         |                 WHERE s.sector_id = $1                                                            +
+                      |       |           |         |                 ORDER BY s.id
+(2 rows)
+

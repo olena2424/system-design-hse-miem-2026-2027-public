@@ -1,0 +1,365 @@
+ Container soldout-hw1-l5-k6-run-891ae18efdea Creating 
+ Container soldout-hw1-l5-k6-run-891ae18efdea Created 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: /scripts/friends.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 200 max VUs, 2m0s max duration (incl. graceful stop):
+              * friends: 20.00 iterations/s for 1m30s (maxVUs: 200, gracefulStop: 30s)
+
+
+running (0m01.0s), 014/200 VUs, 6 complete and 0 interrupted iterations
+friends   [   1% ] 014/200 VUs  0m01.0s/1m30s  20.00 iters/s
+
+running (0m02.0s), 024/200 VUs, 16 complete and 0 interrupted iterations
+friends   [   2% ] 024/200 VUs  0m02.0s/1m30s  20.00 iters/s
+
+running (0m03.0s), 036/200 VUs, 24 complete and 0 interrupted iterations
+friends   [   3% ] 036/200 VUs  0m03.0s/1m30s  20.00 iters/s
+
+running (0m04.0s), 042/200 VUs, 38 complete and 0 interrupted iterations
+friends   [   4% ] 042/200 VUs  0m04.0s/1m30s  20.00 iters/s
+
+running (0m05.0s), 043/200 VUs, 57 complete and 0 interrupted iterations
+friends   [   6% ] 043/200 VUs  0m05.0s/1m30s  20.00 iters/s
+
+running (0m06.0s), 031/200 VUs, 89 complete and 0 interrupted iterations
+friends   [   7% ] 031/200 VUs  0m06.0s/1m30s  20.00 iters/s
+
+running (0m07.0s), 029/200 VUs, 111 complete and 0 interrupted iterations
+friends   [   8% ] 029/200 VUs  0m07.0s/1m30s  20.00 iters/s
+
+running (0m08.0s), 029/200 VUs, 131 complete and 0 interrupted iterations
+friends   [   9% ] 029/200 VUs  0m08.0s/1m30s  20.00 iters/s
+
+running (0m09.0s), 040/200 VUs, 140 complete and 0 interrupted iterations
+friends   [  10% ] 040/200 VUs  0m09.0s/1m30s  20.00 iters/s
+
+running (0m10.0s), 039/200 VUs, 161 complete and 0 interrupted iterations
+friends   [  11% ] 039/200 VUs  0m10.0s/1m30s  20.00 iters/s
+
+running (0m11.0s), 037/200 VUs, 183 complete and 0 interrupted iterations
+friends   [  12% ] 037/200 VUs  0m11.0s/1m30s  20.00 iters/s
+
+running (0m12.0s), 034/200 VUs, 206 complete and 0 interrupted iterations
+friends   [  13% ] 034/200 VUs  0m12.0s/1m30s  20.00 iters/s
+
+running (0m13.0s), 031/200 VUs, 229 complete and 0 interrupted iterations
+friends   [  14% ] 031/200 VUs  0m13.0s/1m30s  20.00 iters/s
+
+running (0m14.0s), 038/200 VUs, 242 complete and 0 interrupted iterations
+friends   [  16% ] 038/200 VUs  0m14.0s/1m30s  20.00 iters/s
+
+running (0m15.0s), 037/200 VUs, 263 complete and 0 interrupted iterations
+friends   [  17% ] 037/200 VUs  0m15.0s/1m30s  20.00 iters/s
+
+running (0m16.0s), 030/200 VUs, 290 complete and 0 interrupted iterations
+friends   [  18% ] 030/200 VUs  0m16.0s/1m30s  20.00 iters/s
+
+running (0m17.0s), 028/200 VUs, 312 complete and 0 interrupted iterations
+friends   [  19% ] 028/200 VUs  0m17.0s/1m30s  20.00 iters/s
+
+running (0m18.0s), 022/200 VUs, 338 complete and 0 interrupted iterations
+friends   [  20% ] 022/200 VUs  0m18.0s/1m30s  20.00 iters/s
+
+running (0m19.0s), 029/200 VUs, 351 complete and 0 interrupted iterations
+friends   [  21% ] 029/200 VUs  0m19.0s/1m30s  20.00 iters/s
+
+running (0m20.0s), 033/200 VUs, 367 complete and 0 interrupted iterations
+friends   [  22% ] 033/200 VUs  0m20.0s/1m30s  20.00 iters/s
+
+running (0m21.0s), 024/200 VUs, 396 complete and 0 interrupted iterations
+friends   [  23% ] 024/200 VUs  0m21.0s/1m30s  20.00 iters/s
+
+running (0m22.0s), 023/200 VUs, 417 complete and 0 interrupted iterations
+friends   [  24% ] 023/200 VUs  0m22.0s/1m30s  20.00 iters/s
+
+running (0m22.1s), 015/200 VUs, 445 complete and 0 interrupted iterations
+friends   [  26% ] 015/200 VUs  0m23.0s/1m30s  20.00 iters/s
+
+running (0m23.1s), 019/200 VUs, 461 complete and 0 interrupted iterations
+friends   [  27% ] 019/200 VUs  0m24.0s/1m30s  20.00 iters/s
+
+running (0m24.1s), 028/200 VUs, 472 complete and 0 interrupted iterations
+friends   [  28% ] 028/200 VUs  0m25.0s/1m30s  20.00 iters/s
+
+running (0m25.1s), 041/200 VUs, 479 complete and 0 interrupted iterations
+friends   [  29% ] 041/200 VUs  0m26.0s/1m30s  20.00 iters/s
+
+running (0m26.1s), 033/200 VUs, 507 complete and 0 interrupted iterations
+friends   [  30% ] 033/200 VUs  0m27.0s/1m30s  20.00 iters/s
+
+running (0m27.1s), 028/200 VUs, 532 complete and 0 interrupted iterations
+friends   [  31% ] 028/200 VUs  0m28.0s/1m30s  20.00 iters/s
+
+running (0m28.1s), 026/200 VUs, 554 complete and 0 interrupted iterations
+friends   [  32% ] 026/200 VUs  0m29.0s/1m30s  20.00 iters/s
+
+running (0m29.1s), 024/200 VUs, 576 complete and 0 interrupted iterations
+friends   [  33% ] 024/200 VUs  0m30.0s/1m30s  20.00 iters/s
+
+running (0m30.1s), 026/200 VUs, 594 complete and 0 interrupted iterations
+friends   [  34% ] 026/200 VUs  0m31.0s/1m30s  20.00 iters/s
+
+running (0m31.1s), 021/200 VUs, 619 complete and 0 interrupted iterations
+friends   [  36% ] 021/200 VUs  0m32.0s/1m30s  20.00 iters/s
+
+running (0m32.1s), 014/200 VUs, 646 complete and 0 interrupted iterations
+friends   [  37% ] 014/200 VUs  0m33.0s/1m30s  20.00 iters/s
+
+running (0m33.1s), 009/200 VUs, 671 complete and 0 interrupted iterations
+friends   [  38% ] 009/200 VUs  0m34.0s/1m30s  20.00 iters/s
+
+running (0m34.1s), 020/200 VUs, 680 complete and 0 interrupted iterations
+friends   [  39% ] 020/200 VUs  0m35.0s/1m30s  20.00 iters/s
+
+running (0m35.1s), 022/200 VUs, 698 complete and 0 interrupted iterations
+friends   [  40% ] 022/200 VUs  0m36.0s/1m30s  20.00 iters/s
+
+running (0m36.1s), 016/200 VUs, 724 complete and 0 interrupted iterations
+friends   [  41% ] 016/200 VUs  0m37.0s/1m30s  20.00 iters/s
+
+running (0m37.1s), 010/200 VUs, 750 complete and 0 interrupted iterations
+friends   [  42% ] 010/200 VUs  0m38.0s/1m30s  20.00 iters/s
+
+running (0m38.1s), 014/200 VUs, 766 complete and 0 interrupted iterations
+friends   [  43% ] 014/200 VUs  0m39.0s/1m30s  20.00 iters/s
+
+running (0m39.1s), 021/200 VUs, 779 complete and 0 interrupted iterations
+friends   [  44% ] 021/200 VUs  0m40.0s/1m30s  20.00 iters/s
+
+running (0m40.1s), 022/200 VUs, 798 complete and 0 interrupted iterations
+friends   [  46% ] 022/200 VUs  0m41.0s/1m30s  20.00 iters/s
+
+running (0m41.1s), 019/200 VUs, 821 complete and 0 interrupted iterations
+friends   [  47% ] 019/200 VUs  0m42.0s/1m30s  20.00 iters/s
+
+running (0m42.1s), 012/200 VUs, 848 complete and 0 interrupted iterations
+friends   [  48% ] 012/200 VUs  0m43.0s/1m30s  20.00 iters/s
+
+running (0m43.1s), 009/200 VUs, 871 complete and 0 interrupted iterations
+friends   [  49% ] 009/200 VUs  0m44.0s/1m30s  20.00 iters/s
+
+running (0m44.1s), 019/200 VUs, 881 complete and 0 interrupted iterations
+friends   [  50% ] 019/200 VUs  0m45.0s/1m30s  20.00 iters/s
+
+running (0m45.1s), 021/200 VUs, 899 complete and 0 interrupted iterations
+friends   [  51% ] 021/200 VUs  0m46.0s/1m30s  20.00 iters/s
+
+running (0m46.1s), 018/200 VUs, 922 complete and 0 interrupted iterations
+friends   [  52% ] 018/200 VUs  0m47.0s/1m30s  20.00 iters/s
+
+running (0m47.1s), 011/200 VUs, 949 complete and 0 interrupted iterations
+friends   [  53% ] 011/200 VUs  0m48.0s/1m30s  20.00 iters/s
+
+running (0m48.1s), 016/200 VUs, 964 complete and 0 interrupted iterations
+friends   [  54% ] 016/200 VUs  0m49.0s/1m30s  20.00 iters/s
+
+running (0m49.1s), 026/200 VUs, 974 complete and 0 interrupted iterations
+friends   [  56% ] 026/200 VUs  0m50.0s/1m30s  20.00 iters/s
+
+running (0m50.1s), 024/200 VUs, 996 complete and 0 interrupted iterations
+friends   [  57% ] 024/200 VUs  0m51.0s/1m30s  20.00 iters/s
+
+running (0m51.1s), 018/200 VUs, 1022 complete and 0 interrupted iterations
+friends   [  58% ] 018/200 VUs  0m52.0s/1m30s  20.00 iters/s
+
+running (0m51.1s), 014/200 VUs, 1046 complete and 0 interrupted iterations
+friends   [  59% ] 014/200 VUs  0m53.0s/1m30s  20.00 iters/s
+
+running (0m52.1s), 022/200 VUs, 1058 complete and 0 interrupted iterations
+friends   [  60% ] 022/200 VUs  0m54.0s/1m30s  20.00 iters/s
+
+running (0m53.1s), 034/200 VUs, 1066 complete and 0 interrupted iterations
+friends   [  61% ] 034/200 VUs  0m55.0s/1m30s  20.00 iters/s
+
+running (0m54.1s), 039/200 VUs, 1081 complete and 0 interrupted iterations
+friends   [  62% ] 039/200 VUs  0m56.0s/1m30s  20.00 iters/s
+
+running (0m55.1s), 043/200 VUs, 1097 complete and 0 interrupted iterations
+friends   [  63% ] 043/200 VUs  0m57.0s/1m30s  20.00 iters/s
+
+running (0m56.1s), 049/200 VUs, 1111 complete and 0 interrupted iterations
+friends   [  64% ] 049/200 VUs  0m58.0s/1m30s  20.00 iters/s
+
+running (0m57.1s), 037/200 VUs, 1143 complete and 0 interrupted iterations
+friends   [  66% ] 037/200 VUs  0m59.0s/1m30s  20.00 iters/s
+
+running (0m58.1s), 036/200 VUs, 1164 complete and 0 interrupted iterations
+friends   [  67% ] 036/200 VUs  1m00.0s/1m30s  20.00 iters/s
+
+running (0m59.1s), 041/200 VUs, 1179 complete and 0 interrupted iterations
+friends   [  68% ] 041/200 VUs  1m01.0s/1m30s  20.00 iters/s
+
+running (1m00.1s), 036/200 VUs, 1204 complete and 0 interrupted iterations
+friends   [  69% ] 036/200 VUs  1m02.0s/1m30s  20.00 iters/s
+
+running (1m01.1s), 028/200 VUs, 1232 complete and 0 interrupted iterations
+friends   [  70% ] 028/200 VUs  1m03.0s/1m30s  20.00 iters/s
+
+running (1m02.1s), 014/200 VUs, 1266 complete and 0 interrupted iterations
+friends   [  71% ] 014/200 VUs  1m04.0s/1m30s  20.00 iters/s
+
+running (1m03.1s), 009/200 VUs, 1291 complete and 0 interrupted iterations
+friends   [  72% ] 009/200 VUs  1m05.0s/1m30s  20.00 iters/s
+
+running (1m04.1s), 018/200 VUs, 1302 complete and 0 interrupted iterations
+friends   [  73% ] 018/200 VUs  1m06.0s/1m30s  20.00 iters/s
+
+running (1m05.1s), 027/200 VUs, 1313 complete and 0 interrupted iterations
+friends   [  74% ] 027/200 VUs  1m07.0s/1m30s  20.00 iters/s
+
+running (1m06.1s), 017/200 VUs, 1343 complete and 0 interrupted iterations
+friends   [  76% ] 017/200 VUs  1m08.0s/1m30s  20.00 iters/s
+
+running (1m07.1s), 010/200 VUs, 1370 complete and 0 interrupted iterations
+friends   [  77% ] 010/200 VUs  1m09.0s/1m30s  20.00 iters/s
+
+running (1m08.1s), 015/200 VUs, 1385 complete and 0 interrupted iterations
+friends   [  78% ] 015/200 VUs  1m10.0s/1m30s  20.00 iters/s
+
+running (1m09.1s), 020/200 VUs, 1400 complete and 0 interrupted iterations
+friends   [  79% ] 020/200 VUs  1m11.0s/1m30s  20.00 iters/s
+
+running (1m10.1s), 029/200 VUs, 1411 complete and 0 interrupted iterations
+friends   [  80% ] 029/200 VUs  1m12.0s/1m30s  20.00 iters/s
+
+running (1m11.1s), 019/200 VUs, 1441 complete and 0 interrupted iterations
+friends   [  81% ] 019/200 VUs  1m13.0s/1m30s  20.00 iters/s
+
+running (1m12.1s), 014/200 VUs, 1466 complete and 0 interrupted iterations
+friends   [  82% ] 014/200 VUs  1m14.0s/1m30s  20.00 iters/s
+
+running (1m13.1s), 009/200 VUs, 1491 complete and 0 interrupted iterations
+friends   [  83% ] 009/200 VUs  1m15.0s/1m30s  20.00 iters/s
+
+running (1m14.1s), 017/200 VUs, 1503 complete and 0 interrupted iterations
+friends   [  84% ] 017/200 VUs  1m16.0s/1m30s  20.00 iters/s
+
+running (1m15.1s), 027/200 VUs, 1513 complete and 0 interrupted iterations
+friends   [  86% ] 027/200 VUs  1m17.0s/1m30s  20.00 iters/s
+
+running (1m16.1s), 020/200 VUs, 1540 complete and 0 interrupted iterations
+friends   [  87% ] 020/200 VUs  1m18.0s/1m30s  20.00 iters/s
+
+running (1m17.1s), 010/200 VUs, 1570 complete and 0 interrupted iterations
+friends   [  88% ] 010/200 VUs  1m19.0s/1m30s  20.00 iters/s
+
+running (1m18.1s), 017/200 VUs, 1583 complete and 0 interrupted iterations
+friends   [  89% ] 017/200 VUs  1m20.0s/1m30s  20.00 iters/s
+
+running (1m19.1s), 021/200 VUs, 1599 complete and 0 interrupted iterations
+friends   [  90% ] 021/200 VUs  1m21.0s/1m30s  20.00 iters/s
+
+running (1m20.1s), 025/200 VUs, 1615 complete and 0 interrupted iterations
+friends   [  91% ] 025/200 VUs  1m22.0s/1m30s  20.00 iters/s
+
+running (1m20.2s), 013/200 VUs, 1647 complete and 0 interrupted iterations
+friends   [  92% ] 013/200 VUs  1m23.0s/1m30s  20.00 iters/s
+
+running (1m21.2s), 016/200 VUs, 1664 complete and 0 interrupted iterations
+friends   [  93% ] 016/200 VUs  1m24.0s/1m30s  20.00 iters/s
+
+running (1m22.2s), 024/200 VUs, 1676 complete and 0 interrupted iterations
+friends   [  94% ] 024/200 VUs  1m25.0s/1m30s  20.00 iters/s
+
+running (1m23.2s), 019/200 VUs, 1701 complete and 0 interrupted iterations
+friends   [  96% ] 019/200 VUs  1m26.0s/1m30s  20.00 iters/s
+
+running (1m24.2s), 026/200 VUs, 1714 complete and 0 interrupted iterations
+friends   [  97% ] 026/200 VUs  1m27.0s/1m30s  20.00 iters/s
+
+running (1m25.2s), 034/200 VUs, 1726 complete and 0 interrupted iterations
+friends   [  98% ] 034/200 VUs  1m28.0s/1m30s  20.00 iters/s
+
+running (1m26.2s), 025/200 VUs, 1755 complete and 0 interrupted iterations
+friends   [  99% ] 025/200 VUs  1m29.0s/1m30s  20.00 iters/s
+
+running (1m27.2s), 021/200 VUs, 1779 complete and 0 interrupted iterations
+friends   [ 100% ] 021/200 VUs  1m30.0s/1m30s  20.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    group_success
+    ✓ 'rate>0.1' rate=95.11%
+
+    http_req_duration{name:group,expected_response:true}
+    ✗ 'p(99)<500' p(99)=603.15ms
+
+    http_req_duration{name:group}
+    ✗ 'p(99)<500' p(99)=603.21ms
+
+    http_req_duration{name:order}
+    ✓ 'p(99)<500' p(99)=313.38ms
+
+    http_req_duration{name:pay}
+    ✗ 'p(99)<800' p(99)=1.2s
+
+    http_req_duration{name:tickets}
+    ✓ 'p(99)<500' p(99)=191.97ms
+
+    server_errors
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 12167   138.309974/s
+    checks_succeeded...: 100.00% 12167 out of 12167
+    checks_failed......: 0.00%   0 out of 12167
+
+    ✓ допуск получен
+    ✓ группа создана либо атомарный конфликт
+    ✓ число hold совпало
+    ✓ повтор вернул ту же группу
+    ✓ заказ создан
+    ✓ заказ оплачен
+    ✓ выпущены все билеты
+
+    CUSTOM
+    group_success.............................: 95.11% 1713 out of 1801
+    server_errors.............................: 0.00%  0 out of 10454
+
+    HTTP
+    http_req_duration.........................: avg=202.5ms  p(50)=98.96ms  p(95)=789.9ms  p(99)=1.07s    max=1.4s    
+      { expected_response:true }..............: avg=201.85ms p(50)=98.24ms  p(95)=790.21ms p(99)=1.07s    max=1.4s    
+      { name:group,expected_response:true }...: avg=224.85ms p(50)=203.46ms p(95)=495.55ms p(99)=603.15ms max=698.64ms
+      { name:group }..........................: avg=227.51ms p(50)=204.4ms  p(95)=495.56ms p(99)=603.21ms max=698.64ms
+      { name:order }..........................: avg=116.44ms p(50)=104.1ms  p(95)=281.25ms p(99)=313.38ms max=493.55ms
+      { name:pay }............................: avg=664.99ms p(50)=674.24ms p(95)=1.09s    p(99)=1.2s     max=1.4s    
+      { name:tickets }........................: avg=41.57ms  p(50)=14.44ms  p(95)=105.18ms p(99)=191.97ms max=302.01ms
+    http_req_failed...........................: 0.84%  88 out of 10454
+    http_reqs.................................: 10454  118.837221/s
+
+    EXECUTION
+    dropped_iterations........................: 0      0/s
+    iteration_duration........................: avg=1.19s    p(50)=1.14s    p(95)=2.08s    p(99)=2.38s    max=2.58s   
+    iterations................................: 1801   20.473105/s
+    vus.......................................: 21     min=9            max=49 
+    vus_max...................................: 200    min=200          max=200
+
+    NETWORK
+    data_received.............................: 9.5 MB 108 kB/s
+    data_sent.................................: 3.1 MB 36 kB/s
+
+
+
+
+running (1m28.0s), 000/200 VUs, 1801 complete and 0 interrupted iterations
+friends ✓ [ 100% ] 000/200 VUs  1m30s  20.00 iters/s
+time="2026-12-20T10:16:57Z" level=error msg="thresholds on metrics 'http_req_duration{name:group,expected_response:true}, http_req_duration{name:group}, http_req_duration{name:pay}' have been crossed"
+

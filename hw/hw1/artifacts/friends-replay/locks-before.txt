@@ -1,0 +1,5 @@
+ calls | rows | total_ms |                                       query                                       
+-------+------+----------+-----------------------------------------------------------------------------------
+  7204 | 7204 |  852.000 | /* booking.lock_seat */ SELECT pg_advisory_xact_lock(hashtext($1::text), $2::int)
+(1 row)
+

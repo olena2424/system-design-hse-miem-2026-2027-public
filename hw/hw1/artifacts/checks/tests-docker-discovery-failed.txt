@@ -1,0 +1,56 @@
+?   	github.com/nikolaysavelev/soldout/cmd/mailgw	[no test files]
+?   	github.com/nikolaysavelev/soldout/cmd/notifier	[no test files]
+?   	github.com/nikolaysavelev/soldout/cmd/soldout	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/booking/adapters/http	0.509s
+--- FAIL: TestConcurrentHolds_ExactlyOneWins (0.00s)
+    store_integration_test.go:38: postgres container: run postgres: generic container: get provider: rootless Docker is not supported on Windows, failed to create Docker provider
+--- FAIL: TestGroups_ConcurrentReplayAndAtomicity (0.00s)
+    store_integration_test.go:223: postgres container: run postgres: generic container: get provider: rootless Docker is not supported on Windows, failed to create Docker provider
+FAIL
+FAIL	github.com/nikolaysavelev/soldout/internal/booking/adapters/pg	0.538s
+?   	github.com/nikolaysavelev/soldout/internal/booking/api	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/booking/app	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/booking/domain	0.788s
+?   	github.com/nikolaysavelev/soldout/internal/catalog/adapters/http	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/catalog/adapters/pg	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/catalog/adapters/valkey	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/catalog/api	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/catalog/app	1.208s
+ok  	github.com/nikolaysavelev/soldout/internal/catalog/domain	0.442s
+ok  	github.com/nikolaysavelev/soldout/internal/notification/adapters/http	1.388s
+ok  	github.com/nikolaysavelev/soldout/internal/notification/adapters/kafka	0.414s
+?   	github.com/nikolaysavelev/soldout/internal/notification/adapters/log	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/notification/adapters/outboxpoll	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/notification/adapters/pg	16.441s
+?   	github.com/nikolaysavelev/soldout/internal/notification/api	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/notification/app	0.325s
+?   	github.com/nikolaysavelev/soldout/internal/payment/adapters/pg	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/payment/adapters/psp	0.288s
+?   	github.com/nikolaysavelev/soldout/internal/payment/api	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/payment/app	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/payment/domain	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/platform/cache	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/platform/config	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/platform/db	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/platform/eventbus	2.210s
+?   	github.com/nikolaysavelev/soldout/internal/platform/faults	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/platform/httpx	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/platform/log	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/platform/metrics	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/platform/otel	0.450s
+ok  	github.com/nikolaysavelev/soldout/internal/platform/outbox	17.051s
+?   	github.com/nikolaysavelev/soldout/internal/queue/adapters/http	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/queue/adapters/pg	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/queue/adapters/valkey	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/queue/api	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/queue/app	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/queue/domain	0.427s
+?   	github.com/nikolaysavelev/soldout/internal/ticketing/adapters/http	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/ticketing/adapters/pg	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/ticketing/api	[no test files]
+?   	github.com/nikolaysavelev/soldout/internal/ticketing/app	[no test files]
+ok  	github.com/nikolaysavelev/soldout/internal/ticketing/domain	1.230s
+?   	github.com/nikolaysavelev/soldout/migrations	[no test files]
+?   	github.com/nikolaysavelev/soldout/seed	[no test files]
+?   	github.com/nikolaysavelev/soldout/tools/invariant-checker	[no test files]
+FAIL

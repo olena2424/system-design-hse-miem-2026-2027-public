@@ -1,0 +1,20 @@
+{
+  "sourceHashes": [
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\catalog\\app\\group.go",
+      "Hash": "F57C2AF321BAA79BEECA01EFFE49283030CB522D5D40F0A0A64F633C978975AE"
+    },
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\booking\\app\\group.go",
+      "Hash": "A42024EC54687325475F4C4A417081B541E5F9AFD6A8F673669A16D73A861EE1"
+    },
+    {
+      "Path": "C:\\projj\\miem\\system-design-hse-miem-2026-2027-public\\soldout\\internal\\booking\\adapters\\pg\\group.go",
+      "Hash": "C0E26503506FE72A1BA4A9D139041EEF8AE5949F218596084A97A36215DA7A21"
+    }
+  ],
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "image": "sha256:4e2c83984b5c0343945b12174d72421e4f059bea9f15826f0a6613feac1a4d72",
+  "stage": "geometry"
+}

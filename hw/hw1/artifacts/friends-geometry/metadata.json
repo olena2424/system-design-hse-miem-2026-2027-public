@@ -1,0 +1,19 @@
+{
+  "profileExit": 0,
+  "groupCount": 4,
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "invariantExit": 0,
+  "duration": "90s",
+  "start": "2026-12-20T10:17:56.5695333+00:00",
+  "stage": "geometry",
+  "image": "sha256:4e2c83984b5c0343945b12174d72421e4f059bea9f15826f0a6613feac1a4d72",
+  "wallSeconds": 90.1669004,
+  "branch": "hw1",
+  "rate": 20,
+  "k6Exit": 99,
+  "traceError": null,
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "end": "2026-12-20T10:19:26.7364337+00:00",
+  "queueSettled": true,
+  "scenario": "group"
+}

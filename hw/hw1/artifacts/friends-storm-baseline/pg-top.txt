@@ -1,0 +1,51 @@
+ calls | total_ms | mean_ms | rows  |                                                                   query                                                                   
+-------+----------+---------+-------+-------------------------------------------------------------------------------------------------------------------------------------------
+ 15174 | 14916.63 |   0.983 | 15174 | /* booking.insert_hold */                                                                                                                +
+       |          |         |       |                 INSERT INTO holds (id, event_id, seat_id, user_id, status, expires_at, created_at)                                       +
+       |          |         |       |                 VALUES ($1, $2, $3, $4, $5, $6, $7)
+ 27920 | 14770.40 |   0.529 | 27920 | /* queue.insert_admission */                                                                                                             +
+       |          |         |       |                 INSERT INTO admissions (token, event_id, user_id, issued_at, expires_at) VALUES ($1, $2, $3, $4, $5)
+ 43094 |  7296.06 |   0.169 | 43094 | SELECT 1 FROM ONLY "public"."events" x WHERE "id" OPERATOR(pg_catalog.=) $1 FOR KEY SHARE OF x
+ 27054 |  7063.20 |   0.261 | 27054 | /* catalog.get_seat */                                                                                                                   +
+       |          |         |       |                 SELECT s.id, s.sector_id, sec.venue_id, s.row_no, s.seat_no                                                              +
+       |          |         |       |                 FROM seats s JOIN sectors sec ON sec.id = s.sector_id                                                                    +
+       |          |         |       |                 WHERE s.id = $1
+ 19034 |  3309.87 |   0.174 | 19034 | /* booking.count_user_holds */                                                                                                           +
+       |          |         |       |                 SELECT count(*) FROM holds WHERE event_id = $1 AND user_id = $2 AND status IN ($3, $4)
+ 18963 |  2175.79 |   0.115 | 18963 | /* booking.seat_sold */                                                                                                                  +
+       |          |         |       |                 SELECT EXISTS (SELECT $3 FROM holds WHERE event_id = $1 AND seat_id = $2 AND status = $4)
+ 56407 |  1830.26 |   0.032 | 56407 | /* catalog.get_event */ SELECT id, name, venue_id, starts_at, sales_open_at, sales_state FROM events WHERE id = $1
+ 15174 |  1732.34 |   0.114 | 15174 | SELECT 1 FROM ONLY "public"."seats" x WHERE "id" OPERATOR(pg_catalog.=) $1 FOR KEY SHARE OF x
+    29 |  1385.34 |  47.770 |   493 | SELECT                                                                                                                                   +
+       |          |         |       |                 current_database() datname,                                                                                              +
+       |          |         |       |                 schemaname,                                                                                                              +
+       |          |         |       |                 relname,                                                                                                                 +
+       |          |         |       |                 seq_scan,                                                                                                                +
+       |          |         |       |                 seq_tup_read,                                                                                                            +
+       |          |         |       |                 idx_scan,                                                                                                                +
+       |          |         |       |                 idx_tup_fetch,                                                                                                           +
+       |          |         |       |                 n_tup_ins,                                                                                                               +
+       |          |         |       |                 n_tup_upd,                                                                                                               +
+       |          |         |       |                 n_tup_del,                                                                                                               +
+       |          |         |       |                 n_tup_hot_upd,                                                                                                           +
+       |          |         |       |                 n_live_tup,                                                                                                              +
+       |          |         |       |                 n_dead_tup,                                                                                                              +
+       |          |         |       |                 n_mod_since_analyze,                                                                                                     +
+       |          |         |       |                 COALESCE(last_vacuum, $1) as last_vacuum,                                                                                +
+       |          |         |       |                 COALESCE(last_autovacuum, $2) as last_autovacuum,                                                                        +
+       |          |         |       |                 COALESCE(last_analyze, $3) as last_analyze,                                                                              +
+       |          |         |       |                 COALESCE(last_autoanalyze, $4) as last_autoanalyze,                                                                      +
+       |          |         |       |                 vacuum_count,                                                                                                            +
+       |          |         |       |                 autovacuum_count,                                                                                                        +
+       |          |         |       |                 analyze_count,                                                                                                           +
+       |          |         |       |                 autoanalyze_count,                                                                                                       +
+       |          |         |       |                 pg_indexes_size(relid) as indexes_size,                                                                                  +
+       |          |         |       |                 pg_table_size(relid) as table_size                                                                                       +
+       |          |         |       |         FROM                                                                                                                             +
+       |          |         |       |                 pg_stat_user_tables
+  2109 |   908.63 |   0.431 |  2109 | /* catalog.bump_sector_version */                                                                                                        +
+       |          |         |       |                         INSERT INTO catalog_sector_version (event_id, sector_id, version, updated_at) VALUES ($1, $2, $3, now())         +
+       |          |         |       |                         ON CONFLICT (event_id, sector_id) DO UPDATE SET version = catalog_sector_version.version + $4, updated_at = now()+
+       |          |         |       |                         RETURNING version
+(10 rows)
+

@@ -1,0 +1,10 @@
+# Отдельный учебный проект: docker compose -p soldout-hw1-l5.
+services:
+  soldout:
+    image: soldout-hw1-l5:${HW1_STAGE:-locks}
+  mailgw:
+    image: soldout-hw1-l5:baseline
+  notifier:
+    image: soldout-hw1-l5:baseline
+
+

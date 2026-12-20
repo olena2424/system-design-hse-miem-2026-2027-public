@@ -1,0 +1,12 @@
+{
+  "semgrep": "tools/semgrep/rules.yml",
+  "date": "2026-12-20T10:55:40.6504126+00:00",
+  "tests": "go test ./... -count=1",
+  "lesson5": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "arch": "go-arch-lint v1.18.0 (Linux)",
+  "go": "go version go1.27.5 windows/amd64",
+  "vet": "go vet ./...",
+  "revision": "4a150509941bfb34d7fd889b04394d4fbca01a0b",
+  "branch": "hw1",
+  "dockerHost": "npipe:////./pipe/dockerDesktopLinuxEngine"
+}
